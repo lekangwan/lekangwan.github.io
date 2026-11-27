@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Lekang Wan, student at Nanjing University. Interests and selected work in legged robotics.">
+  <link rel="canonical" href="https://lekangwan.github.io/">
+  <title>Lekang Wan | Academic Homepage</title>
+  <style>
+    :root {
+      color-scheme: light;
+      font: 1rem/1.65 system-ui, sans-serif;
+      color: #152436;
+      background: #f4f6f8;
+      --muted: #485b6b;
+      --accent: #075b53;
+      --line: #d7dfe6;
+    }
+
+    * { box-sizing: border-box; }
+    body { margin: 0; border-top: .4rem solid var(--accent); }
+    a { color: var(--accent); text-underline-offset: .22em; }
+    a:hover { text-decoration-thickness: .15em; }
+    a:focus-visible { outline: .15rem solid var(--accent); outline-offset: .25rem; }
+    h1, h2, h3, p { margin: 0; }
+    .page { width: min(100% - 3rem, 63rem); margin: 0 auto; }
+
+    .intro {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) minmax(0, 20rem);
+      align-items: center;
+      gap: clamp(1.75rem, 6vw, 5rem);
+      padding: clamp(3.5rem, 10vw, 7.5rem) 0 clamp(2.75rem, 7vw, 5rem);
+    }
+
+    h1 {
+      font: 400 clamp(2.75rem, 8vw, 5.5rem)/1.04 Georgia, serif;
+      letter-spacing: -.045em;
+      overflow-wrap: anywhere;
+    }
+
+    .bio { color: var(--muted); max-width: 43ch; margin-top: 1.1rem; font-size: 1.125rem; }
+    .identity { margin: 0; padding: 1.3rem 1.5rem; border: 1px solid var(--line); background: white; }
+    .identity div + div { border-top: 1px solid var(--line); margin-top: .85rem; padding-top: .85rem; }
+    dt { font-size: .9rem; color: var(--muted); }
+    dd { margin: .15rem 0 0; font-weight: 600; overflow-wrap: anywhere; }
+
+    .work {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) minmax(0, 2fr);
+      border-top: 1px solid var(--line);
+      gap: 1.25rem 2rem;
+      padding: 2rem 0 clamp(3rem, 10vw, 7rem);
+    }
+
+    h2 { font: 400 1.75rem/1.3 Georgia, serif; }
+    h3 { font-size: 1.125rem; margin-bottom: .35rem; }
+    .work p { max-width: 52ch; color: var(--muted); }
+    .links { margin-top: .9rem; display: flex; flex-wrap: wrap; gap: .25rem 1.2rem; }
+
+    @media (max-width: 44rem) {
+      .intro, .work { grid-template-columns: 1fr; }
+      .identity { padding: 1rem 1.2rem; }
+    }
+  </style>
+</head>
+<body>
+  <main class="page">
+    <header class="intro">
+      <div>
+        <h1>Lekang Wan</h1>
+        <p class="bio">My interests include legged locomotion, reinforcement learning, and safe navigation for quadrupedal robots.</p>
+      </div>
+      <dl class="identity">
+        <div>
+          <dt>Affiliation</dt>
+          <dd>Student, Nanjing University</dd>
+        </div>
+        <div>
+          <dt>Email</dt>
+          <dd><a href="mailto:lekangwan@smail.nju.edu.cn">lekangwan@smail.nju.edu.cn</a></dd>
+        </div>
+        <div>
+          <dt>Code</dt>
+          <dd><a href="https://github.com/lekangwan">GitHub</a></dd>
+        </div>
+      </dl>
+    </header>
+
+    <section class="work" aria-labelledby="work">
+      <h2 id="work">Selected work</h2>
+      <article>
+        <h3>REASAN-A2</h3>
+        <p>Navigation and safety policy evaluation in simulation for the Unitree A2 quadruped.</p>
+        <nav class="links" aria-label="REASAN-A2 resources">
+          <a href="https://github.com/lekangwan/REASAN-A2">Source repository</a>
+          <a href="https://github.com/lekangwan/REASAN-A2/releases">Model releases</a>
+        </nav>
+      </article>
+    </section>
+  </main>
+</body>
+</html>
