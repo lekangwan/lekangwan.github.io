@@ -103,6 +103,7 @@ h2 {
 }
 
 main section > p { line-height: 1.75; }
+main section > p + p { margin-top: .75rem; }
 
 .education {
   display: grid;

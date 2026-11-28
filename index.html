@@ -7,6 +7,19 @@
   <link rel="canonical" href="https://lekangwan.github.io/">
   <link rel="stylesheet" href="style.css">
   <title>Lekang Wan · Home</title>
+  <script>
+    const previousSectionPages = {
+      "#education": "education.html",
+      "#research": "research.html",
+      "#contact": "contact.html",
+    };
+    function openPreviousSection() {
+      const page = previousSectionPages[window.location.hash];
+      if (page) window.location.replace(page);
+    }
+    window.addEventListener("hashchange", openPreviousSection);
+    openPreviousSection();
+  </script>
 </head>
 <body>
   <a class="skip-link" href="#about">Skip to content</a>
@@ -36,44 +49,7 @@
       <section id="about" aria-labelledby="about-title">
         <h2 id="about-title">Short Bio</h2>
         <p>I am Lekang Wan, an undergraduate student majoring in Automation at Nanjing University. I am interested in how reinforcement learning can help quadruped robots move and navigate safely around obstacles.</p>
-      </section>
-
-      <section id="education" aria-labelledby="education-title">
-        <h2 id="education-title">Education</h2>
-        <ul class="education">
-          <li>
-            <p class="entry-year"><time datetime="2027">2027</time> entry</p>
-            <div>
-              <h3>Incoming Graduate Student</h3>
-              <p><a href="https://ra.nju.edu.cn/English/About/20260228/i365748.html">School of Robotics and Automation</a>, Nanjing University</p>
-            </div>
-          </li>
-          <li>
-            <p class="entry-year"><time datetime="2023">2023</time> entry</p>
-            <div>
-              <h3>Undergraduate Student in Automation</h3>
-              <p><a href="https://sme.nju.edu.cn/englishversion/52899/list.htm">School of Management and Engineering</a>, Nanjing University</p>
-            </div>
-          </li>
-        </ul>
-      </section>
-
-      <section id="research" aria-labelledby="research-title">
-        <h2 id="research-title">Research interests</h2>
-        <ul class="topics">
-          <li>
-            <h3>Legged locomotion</h3>
-            <p>Gait control and adaptation for quadrupedal robots.</p>
-          </li>
-          <li>
-            <h3>Reinforcement learning</h3>
-            <p>Learning control policies for locomotion and navigation.</p>
-          </li>
-          <li>
-            <h3>Safe navigation</h3>
-            <p>Obstacle avoidance and safe motion in cluttered environments.</p>
-          </li>
-        </ul>
+        <p>In 2027, I will join Nanjing University’s School of Robotics and Automation as a graduate student. See my <a href="education.html">education</a> and <a href="research.html">research interests</a>.</p>
       </section>
     </main>
   </div>
