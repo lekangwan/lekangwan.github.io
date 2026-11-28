@@ -41,6 +41,16 @@ section, address { scroll-margin-top: 1.75rem; }
   top: 1.75rem;
 }
 
+.profile-photo {
+  display: block;
+  width: 11.25rem;
+  height: 11.25rem;
+  margin-bottom: 1.125rem;
+  border: 2px solid var(--rule);
+  border-radius: 50%;
+  object-fit: cover;
+}
+
 h1 {
   font-size: 1.6rem;
   line-height: 1.2;
@@ -138,6 +148,7 @@ main section > p { line-height: 1.75; }
   }
 
   .profile { position: static; }
+  .profile-photo { width: 8.75rem; height: 8.75rem; }
   .topics { grid-template-columns: minmax(0, 1fr); }
 }
 
