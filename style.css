@@ -94,6 +94,23 @@ h2 {
 
 main section > p { line-height: 1.75; }
 
+.education {
+  display: grid;
+  gap: .85rem;
+  padding: 0;
+  list-style: none;
+}
+
+.education li {
+  display: grid;
+  grid-template-columns: 7rem minmax(0, 1fr);
+  gap: .15rem 1rem;
+}
+
+.education h3 { font-size: 1rem; }
+.education p { color: var(--muted); }
+.entry-year { font-variant-numeric: tabular-nums; }
+
 .topics {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
@@ -122,4 +139,8 @@ main section > p { line-height: 1.75; }
 
   .profile { position: static; }
   .topics { grid-template-columns: minmax(0, 1fr); }
+}
+
+@media (max-width: 32rem) {
+  .education li { grid-template-columns: minmax(0, 1fr); }
 }
