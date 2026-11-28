@@ -3,99 +3,88 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Lekang Wan, student at Nanjing University. Interests and selected work in legged robotics.">
+  <meta name="description" content="Lekang Wan, student at Nanjing University. Legged robotics, reinforcement learning, and safe navigation for quadrupeds.">
   <link rel="canonical" href="https://lekangwan.github.io/">
+  <link rel="stylesheet" href="style.css">
   <title>Lekang Wan | Academic Homepage</title>
-  <style>
-    :root {
-      color-scheme: light;
-      font: 1rem/1.65 system-ui, sans-serif;
-      color: #152436;
-      background: #f4f6f8;
-      --muted: #485b6b;
-      --accent: #075b53;
-      --line: #d7dfe6;
-    }
-
-    * { box-sizing: border-box; }
-    body { margin: 0; border-top: .4rem solid var(--accent); }
-    a { color: var(--accent); text-underline-offset: .22em; }
-    a:hover { text-decoration-thickness: .15em; }
-    a:focus-visible { outline: .15rem solid var(--accent); outline-offset: .25rem; }
-    h1, h2, h3, p { margin: 0; }
-    .page { width: min(100% - 3rem, 63rem); margin: 0 auto; }
-
-    .intro {
-      display: grid;
-      grid-template-columns: minmax(0, 1fr) minmax(0, 20rem);
-      align-items: center;
-      gap: clamp(1.75rem, 6vw, 5rem);
-      padding: clamp(3.5rem, 10vw, 7.5rem) 0 clamp(2.75rem, 7vw, 5rem);
-    }
-
-    h1 {
-      font: 400 clamp(2.75rem, 8vw, 5.5rem)/1.04 Georgia, serif;
-      letter-spacing: -.045em;
-      overflow-wrap: anywhere;
-    }
-
-    .bio { color: var(--muted); max-width: 43ch; margin-top: 1.1rem; font-size: 1.125rem; }
-    .identity { margin: 0; padding: 1.3rem 1.5rem; border: 1px solid var(--line); background: white; }
-    .identity div + div { border-top: 1px solid var(--line); margin-top: .85rem; padding-top: .85rem; }
-    dt { font-size: .9rem; color: var(--muted); }
-    dd { margin: .15rem 0 0; font-weight: 600; overflow-wrap: anywhere; }
-
-    .work {
-      display: grid;
-      grid-template-columns: minmax(0, 1fr) minmax(0, 2fr);
-      border-top: 1px solid var(--line);
-      gap: 1.25rem 2rem;
-      padding: 2rem 0 clamp(3rem, 10vw, 7rem);
-    }
-
-    h2 { font: 400 1.75rem/1.3 Georgia, serif; }
-    h3 { font-size: 1.125rem; margin-bottom: .35rem; }
-    .work p { max-width: 52ch; color: var(--muted); }
-    .links { margin-top: .9rem; display: flex; flex-wrap: wrap; gap: .25rem 1.2rem; }
-
-    @media (max-width: 44rem) {
-      .intro, .work { grid-template-columns: 1fr; }
-      .identity { padding: 1rem 1.2rem; }
-    }
-  </style>
 </head>
 <body>
-  <main class="page">
-    <header class="intro">
-      <div>
-        <h1>Lekang Wan</h1>
-        <p class="bio">My interests include legged locomotion, reinforcement learning, and safe navigation for quadrupedal robots.</p>
-      </div>
-      <dl class="identity">
-        <div>
-          <dt>Affiliation</dt>
-          <dd>Student, Nanjing University</dd>
-        </div>
-        <div>
-          <dt>Email</dt>
-          <dd><a href="mailto:lekangwan@smail.nju.edu.cn">lekangwan@smail.nju.edu.cn</a></dd>
-        </div>
-        <div>
-          <dt>Code</dt>
-          <dd><a href="https://github.com/lekangwan">GitHub</a></dd>
-        </div>
-      </dl>
-    </header>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="site-name" href="#about">Lekang Wan</a>
+      <nav aria-label="Main navigation">
+        <ul>
+          <li><a href="#about">About</a></li>
+          <li><a href="#research">Research</a></li>
+          <li><a href="#projects">Projects</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
 
-    <section class="work" aria-labelledby="work">
-      <h2 id="work">Selected work</h2>
-      <article>
-        <h3>REASAN-A2</h3>
-        <p>Navigation and safety policy evaluation in simulation for the Unitree A2 quadruped.</p>
-        <nav class="links" aria-label="REASAN-A2 resources">
-          <a href="https://github.com/lekangwan/REASAN-A2">Source repository</a>
-          <a href="https://github.com/lekangwan/REASAN-A2/releases">Model releases</a>
-        </nav>
+  <main id="main" class="container">
+    <section id="about" class="intro" aria-labelledby="name">
+      <div>
+        <h1 id="name">Lekang Wan</h1>
+        <p class="affiliation">Student, <a href="https://www.nju.edu.cn/en/">Nanjing University</a></p>
+        <p class="bio">I work on legged robotics, with an interest in how quadrupeds learn to move and navigate safely around obstacles.</p>
+        <address class="contact">
+          <a href="mailto:lekangwan@smail.nju.edu.cn">lekangwan@smail.nju.edu.cn</a>
+          <a href="https://github.com/lekangwan">GitHub</a>
+        </address>
+      </div>
+
+      <figure class="project-figure">
+        <img src="assets/reasan-a2-maze.jpg" width="1280" height="720" alt="A dark blue Unitree A2 at the end of a simulated maze, with its route shown on an inset map.">
+        <figcaption>
+          <a href="#reasan-a2">REASAN-A2</a><span>A baseline maze run in Isaac Sim</span>
+        </figcaption>
+      </figure>
+    </section>
+
+    <section id="research" class="page-section" aria-labelledby="research-title">
+      <h2 id="research-title">Research interests</h2>
+      <ul class="interest-list">
+        <li>
+          <h3>Legged locomotion</h3>
+          <p>Gait control and adaptation for quadrupedal robots.</p>
+        </li>
+        <li>
+          <h3>Reinforcement learning</h3>
+          <p>Training and evaluating policies for locomotion and navigation.</p>
+        </li>
+        <li>
+          <h3>Safe navigation</h3>
+          <p>Combining navigation and safety policies in obstacle-rich environments.</p>
+        </li>
+      </ul>
+    </section>
+
+    <section id="projects" class="page-section projects" aria-labelledby="projects-title">
+      <h2 id="projects-title">Selected project</h2>
+      <article id="reasan-a2" class="project" aria-labelledby="project-title">
+        <div>
+          <p class="project-type">2026 · Robotics simulation</p>
+          <h3 id="project-title">REASAN-A2</h3>
+          <p class="project-subtitle">Safe navigation for the Unitree A2</p>
+          <p>I worked on reproducing the REASAN simulation setup on the Unitree Go2 and adapting its navigation stack to the Unitree A2. The project compares navigation and safety policy pairings using identical simulated maze trials and initial states.</p>
+          <ul class="project-links">
+            <li><a href="https://github.com/lekangwan/REASAN-A2">Source code</a></li>
+            <li><a href="https://github.com/lekangwan/REASAN-A2/releases/tag/v0.2.2">Model weights</a></li>
+            <li><a href="https://github.com/lekangwan/REASAN-A2/releases/tag/v0.1.0">Simulation recordings</a></li>
+          </ul>
+        </div>
+        <dl class="project-result">
+          <div>
+            <dt>Static maze evaluation</dt>
+            <dd><strong>60 of 80</strong> trials reached the goal</dd>
+          </div>
+          <div>
+            <dt>Best policy pairing</dt>
+            <dd>Fine-tuned navigation with a safety policy trained further under the original reward</dd>
+          </div>
+        </dl>
       </article>
     </section>
   </main>
